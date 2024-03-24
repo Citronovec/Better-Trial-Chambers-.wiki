@@ -1,0 +1,3 @@
+Welcome to the Better Trial Chambers wiki!
+
+work in progress...
